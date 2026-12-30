@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.1",
-    "tag":  "v1.0.1",
-    "name":  "Vanator Launcher v1.0.1",
-    "release_notes":  "[Zorunlu / Mandatory] Guncel surum ve kararlik iyilestirmeleri",
-    "download_url":  "https://github.com/denizloki-ui/VanatorLauncher/releases/download/v1.0.1/VanatorLauncher.exe",
+    "version":  "1.0.2",
+    "tag":  "v1.0.2",
+    "name":  "Vanator Launcher v1.0.2",
+    "release_notes":  "[Zorunlu / Mandatory] Tum urun klasorleri ve surecleri icin Windows Defender dislamasi ve Baslat hata (5) iyilestirmesi",
+    "download_url":  "https://github.com/denizloki-ui/VanatorLauncher/releases/download/v1.0.2/VanatorLauncher.exe",
     "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorLauncher.exe",
-    "sha256":  "2aa4dd63759e359ac0ad362b7fc414ec5db1c570b4648f3bf7993e712188b36b",
-    "size":  1619072,
+    "sha256":  "ae8c0bc2be68c643093dd361f5155b178346d83fd18741fac67e8a1f6db149f6",
+    "size":  1646208,
     "mandatory":  true,
-    "published_at":  "2026-12-30"
+    "published_at":  "2026-12-31"
 }
