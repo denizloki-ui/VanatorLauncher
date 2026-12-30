@@ -1,0 +1,12 @@
+{
+    "version":  "1.0.0",
+    "tag":  "v1.0.0",
+    "name":  "Vanator Launcher v1.0.0",
+    "release_notes":  "[Zorunlu / Mandatory] Ilk surum, GitHub otomatik guncelleme ve sunucu tarafli koruma",
+    "download_url":  "https://github.com/denizloki-ui/VanatorLauncher/releases/download/v1.0.0/VanatorLauncher.exe",
+    "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorLauncher.exe",
+    "sha256":  "3088ac0bbb63cf81b754d82d25d0c8185a31ebecac780cd14c3e1348c8ad77bf",
+    "size":  1670272,
+    "mandatory":  true,
+    "published_at":  "2026-12-30"
+}
