@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.2",
-    "tag":  "v1.0.2",
-    "name":  "Vanator Launcher v1.0.2",
-    "release_notes":  "[Zorunlu / Mandatory] Tum urun klasorleri ve surecleri icin Windows Defender dislamasi ve Baslat hata (5) iyilestirmesi",
-    "download_url":  "https://github.com/denizloki-ui/VanatorLauncher/releases/download/v1.0.2/VanatorLauncher.exe",
+    "version":  "1.0.3",
+    "tag":  "v1.0.3",
+    "name":  "Vanator Launcher v1.0.3",
+    "release_notes":  "[Zorunlu / Mandatory] v1.0.3: Multi-key kurulum ticket duzeltmesi, Defender dislama listesi ve non-blocking hata-5 kurtarma",
+    "download_url":  "https://github.com/denizloki-ui/VanatorLauncher/releases/download/v1.0.3/VanatorLauncher.exe",
     "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorLauncher.exe",
-    "sha256":  "ae8c0bc2be68c643093dd361f5155b178346d83fd18741fac67e8a1f6db149f6",
-    "size":  1646208,
+    "sha256":  "3fa92908ab9f16117933ffc649677a31cf550efd1ca9caff6c51f2ec7760dbf9",
+    "size":  1658496,
     "mandatory":  true,
     "published_at":  "2026-12-31"
 }
