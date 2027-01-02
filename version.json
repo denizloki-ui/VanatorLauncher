@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.3",
-    "tag":  "v1.0.3",
-    "name":  "Vanator Launcher v1.0.3",
-    "release_notes":  "[Zorunlu / Mandatory] v1.0.3: Multi-key kurulum ticket duzeltmesi, Defender dislama listesi ve non-blocking hata-5 kurtarma",
-    "download_url":  "https://github.com/denizloki-ui/VanatorLauncher/releases/download/v1.0.3/VanatorLauncher.exe",
+    "version":  "1.0.4",
+    "tag":  "v1.0.4",
+    "name":  "Vanator Launcher v1.0.4",
+    "release_notes":  "[Zorunlu / Mandatory] Themida64 koruma, RSA-2048 yanit muhru, SPKI/Root TLS pinleme, TOCTOU guvenligi ve blacklist tam silme",
+    "download_url":  "https://github.com/denizloki-ui/VanatorLauncher/releases/download/v1.0.4/VanatorLauncher.exe",
     "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorLauncher.exe",
-    "sha256":  "3fa92908ab9f16117933ffc649677a31cf550efd1ca9caff6c51f2ec7760dbf9",
-    "size":  1658496,
+    "sha256":  "efcc234b0ae982b8ef12f896fa3984ab6781b15756a24705944ee201584a6691",
+    "size":  16242320,
     "mandatory":  true,
-    "published_at":  "2026-12-31"
+    "published_at":  "2027-01-02"
 }
